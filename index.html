@@ -1,0 +1,1769 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ẹ káàbọ̀, Irepodun/Orolu. Official campaign landing page and PEACE Manifesto (2027–2031) for GN Adekunle, Osun State House of Assembly." />
+  <title>GN Adekunle | PEACE Manifesto 2027–2031 — Irepodun/Orolu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --forest-900: #0b2b20;
+      --forest-800: #0f3d2e;
+      --forest-700: #16543f;
+      --forest-100: #e7f2ed;
+      --gold-600: #a87118;
+      --gold-500: #c68b2c;
+      --gold-400: #dfa542;
+      --gold-100: #fbf3e4;
+      --ivory-50: #faf8f3;
+      --ivory-100: #f3efe6;
+      --surface: #ffffff;
+      --ink-900: #141b17;
+      --ink-700: #39453f;
+      --ink-500: #5c6b63;
+      --border: #dfe5e0;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --shadow-sm: 0 2px 10px rgba(11, 43, 32, 0.05);
+      --shadow-md: 0 12px 32px rgba(11, 43, 32, 0.09);
+      --shadow-lg: 0 22px 48px rgba(11, 43, 32, 0.14);
+      --font-display: "Fraunces", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max-w: 1180px;
+      --transition: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 82px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: clamp(0.98rem, 0.3vw + 0.92rem, 1.06rem);
+      line-height: 1.65;
+      color: var(--ink-900);
+      background: var(--ivory-50);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--gold-500);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: min(var(--max-w), 100% - 2.2rem);
+      margin-inline: auto;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--gold-600);
+      background: var(--gold-100);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid rgba(198, 139, 44, 0.28);
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      line-height: 1.18;
+      margin: 0;
+      color: var(--forest-900);
+    }
+
+    h1 { font-size: clamp(2.1rem, 4.2vw, 3.45rem); }
+    h2 { font-size: clamp(1.65rem, 3vw, 2.35rem); }
+    h3 { font-size: clamp(1.2rem, 1.8vw, 1.45rem); }
+
+    .section {
+      padding: clamp(3.5rem, 6vw, 5.5rem) 0;
+    }
+
+    .section--alt {
+      background: var(--ivory-100);
+      border-block: 1px solid var(--border);
+    }
+
+    .section--forest {
+      background: linear-gradient(155deg, var(--forest-900) 0%, var(--forest-800) 100%);
+      color: #f4f8f5;
+    }
+
+    .section--forest h2,
+    .section--forest h3 {
+      color: #ffffff;
+    }
+
+    .section-header {
+      max-width: 68ch;
+      margin-bottom: 2.25rem;
+    }
+
+    .section-header p {
+      margin: 0.75rem 0 0;
+      color: var(--ink-700);
+    }
+
+    .section--forest .section-header p {
+      color: rgba(244, 248, 245, 0.84);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.78rem 1.35rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: transform var(--transition), background-color var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+    .btn:active { transform: translateY(0); }
+
+    .btn--primary {
+      background: var(--gold-500);
+      color: #ffffff;
+      border-color: var(--gold-500);
+      box-shadow: 0 6px 18px rgba(198, 139, 44, 0.28);
+    }
+
+    .btn--primary:hover {
+      background: var(--gold-600);
+      border-color: var(--gold-600);
+    }
+
+    .btn--forest {
+      background: var(--forest-800);
+      color: #ffffff;
+      border-color: var(--forest-800);
+    }
+
+    .btn--forest:hover {
+      background: var(--forest-700);
+    }
+
+    .btn--outline {
+      background: transparent;
+      color: var(--forest-900);
+      border-color: var(--border);
+    }
+
+    .btn--outline:hover {
+      border-color: var(--forest-700);
+      background: var(--forest-100);
+    }
+
+    .btn--ghost-light {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn--ghost-light:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .btn--sm {
+      padding: 0.52rem 0.9rem;
+      font-size: 0.86rem;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 248, 243, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 72px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-weight: 700;
+      color: var(--forest-900);
+    }
+
+    .brand__badge {
+      display: grid;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--forest-800);
+      color: var(--gold-400);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .brand__text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand__name { font-size: 1rem; }
+    .brand__sub {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--ink-500);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      padding: 0.5rem 0.72rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-700);
+      transition: background-color var(--transition), color var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.is-active {
+      color: var(--forest-900);
+      background: var(--forest-100);
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .burger {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      width: 42px;
+      height: 42px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    @media (max-width: 960px) {
+      .nav-links, .nav-cta .btn--outline { display: none; }
+      .burger { display: inline-flex; }
+      .nav-links.is-open {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: var(--ivory-50);
+        border-bottom: 1px solid var(--border);
+        padding: 1rem 1.25rem 1.4rem;
+        box-shadow: var(--shadow-md);
+      }
+      .nav-links.is-open a {
+        padding: 0.75rem 0.9rem;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      padding: clamp(2.5rem, 5vw, 4.5rem) 0 clamp(3rem, 5.5vw, 4.75rem);
+      background:
+        radial-gradient(circle at 88% 15%, rgba(198, 139, 44, 0.14), transparent 42%),
+        radial-gradient(circle at 12% 85%, rgba(15, 61, 46, 0.08), transparent 45%),
+        var(--ivory-50);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero__grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.85fr;
+      gap: clamp(2rem, 4vw, 3.5rem);
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero__grid { grid-template-columns: 1fr; }
+    }
+
+    .hero__greeting {
+      margin-top: 1rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .hero__lead {
+      margin: 1rem 0 1.5rem;
+      font-size: clamp(1.02rem, 1.3vw, 1.15rem);
+      color: var(--ink-700);
+      max-width: 58ch;
+    }
+
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .peace-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0.55rem;
+    }
+
+    @media (max-width: 640px) {
+      .peace-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    .peace-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.6rem 0.65rem;
+      box-shadow: var(--shadow-sm);
+      transition: border-color var(--transition), transform var(--transition);
+    }
+
+    .peace-pill:hover {
+      border-color: var(--gold-500);
+      transform: translateY(-2px);
+    }
+
+    .peace-pill__letter {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--forest-800);
+      display: block;
+    }
+
+    .peace-pill__label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--ink-700);
+      line-height: 1.25;
+    }
+
+    .portrait-card {
+      position: relative;
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 0.85rem;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .portrait-card__frame {
+      border-radius: calc(var(--radius-lg) - 6px);
+      overflow: hidden;
+      aspect-ratio: 4 / 4.3;
+      background: var(--forest-900);
+    }
+
+    .portrait-card__frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .portrait-card__caption {
+      margin-top: 0.85rem;
+      padding: 0.75rem 0.9rem;
+      border-radius: var(--radius-sm);
+      background: var(--ivory-100);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .portrait-card__name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--forest-900);
+      font-size: 1.05rem;
+    }
+
+    .portrait-card__meta {
+      font-size: 0.8rem;
+      color: var(--ink-500);
+      font-weight: 600;
+    }
+
+    /* Speak Up */
+    .speak-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    @media (max-width: 920px) {
+      .speak-grid { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: clamp(1.35rem, 2.5vw, 2rem);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .priority-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin: 0.65rem 0 1.25rem;
+    }
+
+    .chip-btn {
+      padding: 0.5rem 0.85rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--ivory-50);
+      color: var(--ink-700);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .chip-btn:hover {
+      border-color: var(--forest-700);
+    }
+
+    .chip-btn[aria-pressed="true"] {
+      background: var(--forest-800);
+      border-color: var(--forest-800);
+      color: #ffffff;
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      .field-row { grid-template-columns: 1fr; }
+    }
+
+    .field {
+      margin-bottom: 1rem;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--forest-900);
+      margin-bottom: 0.38rem;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 0.68rem 0.85rem;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border);
+      background: var(--ivory-50);
+      transition: border-color var(--transition), background-color var(--transition);
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      background: #ffffff;
+      border-color: var(--forest-700);
+    }
+
+    .feedback-banner {
+      margin-top: 0.9rem;
+      padding: 0.8rem 1rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: none;
+    }
+
+    .feedback-banner.is-visible { display: block; }
+    .feedback-banner--success {
+      background: var(--forest-100);
+      color: var(--forest-900);
+      border: 1px solid rgba(22, 84, 63, 0.28);
+    }
+    .feedback-banner--error {
+      background: #fef2f2;
+      color: #991b1b;
+      border: 1px solid #fecaca;
+    }
+
+    .tally-item {
+      margin-bottom: 1rem;
+    }
+
+    .tally-item__top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 0.32rem;
+    }
+
+    .tally-bar {
+      height: 10px;
+      border-radius: 999px;
+      background: var(--ivory-100);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .tally-bar__fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--forest-800), var(--gold-500));
+      border-radius: 999px;
+      transition: width 380ms ease;
+    }
+
+    .recent-notes {
+      margin-top: 1.4rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .note-item {
+      padding: 0.7rem 0.85rem;
+      border-radius: var(--radius-sm);
+      background: var(--ivory-50);
+      border: 1px solid var(--border);
+      margin-bottom: 0.65rem;
+      font-size: 0.88rem;
+    }
+
+    .note-item__meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--gold-600);
+      margin-bottom: 0.25rem;
+    }
+
+    /* Community Tabs */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .tab-btn {
+      padding: 0.68rem 1.25rem;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      font-weight: 700;
+      color: var(--ink-700);
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background: var(--forest-800);
+      border-color: var(--forest-800);
+      color: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .community-panel {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.35rem;
+    }
+
+    @media (max-width: 900px) {
+      .community-panel { grid-template-columns: 1fr; }
+    }
+
+    .sub-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--gold-600);
+      margin-bottom: 0.45rem;
+      display: block;
+    }
+
+    .clean-list {
+      margin: 0.5rem 0 0;
+      padding-left: 1.15rem;
+      color: var(--ink-700);
+    }
+
+    .clean-list li { margin-bottom: 0.45rem; }
+
+    /* Five PEACE Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.15rem;
+      margin-bottom: 2rem;
+    }
+
+    .pillar-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius-md);
+      padding: 1.3rem;
+      cursor: pointer;
+      text-align: left;
+      transition: transform var(--transition), background-color var(--transition), border-color var(--transition);
+    }
+
+    .pillar-card:hover,
+    .pillar-card.is-selected {
+      background: rgba(255, 255, 255, 0.13);
+      border-color: var(--gold-400);
+      transform: translateY(-2px);
+    }
+
+    .pillar-card__letter {
+      display: inline-grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background: var(--gold-500);
+      color: #ffffff;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .pillar-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: rgba(244, 248, 245, 0.82);
+    }
+
+    .pillar-detail {
+      background: var(--surface);
+      color: var(--ink-900);
+      border-radius: var(--radius-md);
+      padding: clamp(1.4rem, 2.5vw, 2.1rem);
+      box-shadow: var(--shadow-lg);
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1.75rem;
+    }
+
+    @media (max-width: 860px) {
+      .pillar-detail { grid-template-columns: 1fr; }
+    }
+
+    .measure-box {
+      background: var(--ivory-50);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1.1rem;
+    }
+
+    /* Full Manifesto Accordion */
+    .manifesto-box {
+      margin-top: 2rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .manifesto-toggle {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.2rem 1.5rem;
+      background: var(--ivory-100);
+      border: none;
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--forest-900);
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .manifesto-body {
+      padding: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .manifesto-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+
+    .manifesto-block {
+      background: var(--ivory-50);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1.1rem;
+    }
+
+    /* Ask GN FAQ */
+    .faq-list {
+      display: grid;
+      gap: 0.85rem;
+      max-width: 860px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.05rem 1.3rem;
+      background: transparent;
+      border: none;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--forest-900);
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .faq-a {
+      padding: 0 1.3rem 1.15rem;
+      color: var(--ink-700);
+      border-top: 1px dashed var(--border);
+      padding-top: 0.9rem;
+    }
+
+    /* Meet Me */
+    .meet-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.35rem;
+    }
+
+    @media (max-width: 900px) {
+      .meet-grid { grid-template-columns: 1fr; }
+    }
+
+    .pvc-banner {
+      margin-top: 1.75rem;
+      background: var(--gold-100);
+      border: 1.5px solid rgba(198, 139, 44, 0.4);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--forest-900);
+      color: rgba(244, 248, 245, 0.82);
+      padding: 2.5rem 0;
+      font-size: 0.9rem;
+    }
+
+    .footer__inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="#top" class="brand" aria-label="GN Adekunle Home">
+        <span class="brand__badge" aria-hidden="true">GN</span>
+        <span class="brand__text">
+          <span class="brand__name">GN Adekunle</span>
+          <span class="brand__sub">Irepodun/Orolu • PEACE 2027–2031</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#speak-up">Speak Up</a></li>
+          <li><a href="#community">Your Community</a></li>
+          <li><a href="#the-plan">The Plan</a></li>
+          <li><a href="#ask-gn">Ask GN</a></li>
+          <li><a href="#meet-me">Meet Me</a></li>
+          <li><a href="#full-manifesto">Manifesto</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#speak-up" class="btn btn--outline btn--sm">Share Priority</a>
+        <a href="#meet-me" class="btn btn--primary btn--sm">Join PEACE</a>
+        <button type="button" class="burger" id="burgerBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <span class="eyebrow">Osun State House of Assembly • Agenda 2027–2031</span>
+          <h1 class="hero__greeting">Ẹ káàbọ̀, Irepodun/Orolu</h1>
+          <p class="hero__lead">
+            <strong>Peace first, then progress.</strong> Ifon-Osun, Erin-Osun, and Ilobu share one home, one history, and one future—with good schools, working clinics, market roads, and a fair chance for every household.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#speak-up" class="btn btn--primary">Speak Up on Priorities</a>
+            <a href="#the-plan" class="btn btn--forest">Explore the PEACE Plan</a>
+            <a href="#full-manifesto" class="btn btn--outline">Read Full Manifesto</a>
+          </div>
+
+          <div class="peace-strip" aria-label="Five PEACE Commitments">
+            <a href="#the-plan" class="peace-pill" data-pillar-jump="P">
+              <span class="peace-pill__letter">P</span>
+              <span class="peace-pill__label">Peace &amp; Unity</span>
+            </a>
+            <a href="#the-plan" class="peace-pill" data-pillar-jump="E1">
+              <span class="peace-pill__letter">E</span>
+              <span class="peace-pill__label">Women &amp; Widows</span>
+            </a>
+            <a href="#the-plan" class="peace-pill" data-pillar-jump="A">
+              <span class="peace-pill__letter">A</span>
+              <span class="peace-pill__label">Advancing Youth</span>
+            </a>
+            <a href="#the-plan" class="peace-pill" data-pillar-jump="C">
+              <span class="peace-pill__letter">C</span>
+              <span class="peace-pill__label">Community Projects</span>
+            </a>
+            <a href="#the-plan" class="peace-pill" data-pillar-jump="E2">
+              <span class="peace-pill__letter">E</span>
+              <span class="peace-pill__label">Equal Voice</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="portrait-card" aria-label="Candidate Portrait">
+          <div class="portrait-card__frame">
+            <img src="./images2.png" alt="Portrait of GN Adekunle wearing white traditional attire and a green cap" />
+          </div>
+          <div class="portrait-card__caption">
+            <div>
+              <div class="portrait-card__name">GN Adekunle</div>
+              <div class="portrait-card__meta">Irepodun/Orolu Constituency • 2027–2031</div>
+            </div>
+            <span class="eyebrow">Peace First</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Speak Up -->
+    <section id="speak-up" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Resident Voice</span>
+          <h2>Speak Up: What Matters Most to Your Household?</h2>
+          <p>
+            Select your priorities, choose your town, and add your details. Submitting opens a prefilled WhatsApp message to the campaign; tap Send in WhatsApp to deliver it. The tally is only a local preview on this device, not a campaign-wide count.
+          </p>
+        </div>
+
+        <div class="speak-grid">
+          <form class="card" id="speakUpForm" novalidate>
+            <fieldset style="border:0; padding:0; margin:0;">
+              <legend class="field"><label style="margin-bottom:0;">1. Select Priorities (choose one or more)</label></legend>
+              <div class="priority-chips" id="priorityChips" role="group" aria-label="Constituency priorities">
+                <button type="button" class="chip-btn" data-priority="Roads & Market Access" aria-pressed="true">Roads &amp; Market Access</button>
+                <button type="button" class="chip-btn" data-priority="Health Centres & Care" aria-pressed="true">Health Centres &amp; Care</button>
+                <button type="button" class="chip-btn" data-priority="School Fees & Classrooms" aria-pressed="false">School Fees &amp; Classrooms</button>
+                <button type="button" class="chip-btn" data-priority="Interest-Free Micro-Loans" aria-pressed="false">Interest-Free Micro-Loans</button>
+                <button type="button" class="chip-btn" data-priority="Youth Skills & ICT" aria-pressed="false">Youth Skills &amp; ICT</button>
+                <button type="button" class="chip-btn" data-priority="Peace, Security & Land" aria-pressed="false">Peace, Security &amp; Land</button>
+              </div>
+            </fieldset>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="residentTown">Your Community</label>
+                <select id="residentTown" name="town" required>
+                  <option value="Ifon-Osun">Ifon-Osun</option>
+                  <option value="Erin-Osun">Erin-Osun</option>
+                  <option value="Ilobu">Ilobu</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="residentPhone">Phone Number (WhatsApp / SMS)</label>
+                <input type="tel" id="residentPhone" name="phone" placeholder="e.g. 0803 000 0000" maxlength="30" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="residentName">Your Name (Optional)</label>
+              <input type="text" id="residentName" name="name" placeholder="e.g. Adeola / Ward Resident" maxlength="100" />
+            </div>
+
+            <div class="field">
+              <label for="residentNote">Your Note or Specific Concern</label>
+              <textarea id="residentNote" name="note" rows="3" maxlength="500" placeholder="Tell us about a road, clinic, school, widow/youth support need, or project..." required></textarea>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;">
+              <button type="submit" class="btn btn--primary">Send My Priorities</button>
+              <button type="button" class="btn btn--outline btn--sm" id="exportCsvBtn">Download Saved CSV</button>
+            </div>
+
+            <div id="speakFeedback" class="feedback-banner" role="status" aria-live="polite"></div>
+          </form>
+
+          <aside class="card" aria-label="Local Priority Preview">
+            <div style="display:flex; justify-content:space-between; align-items:baseline; gap:0.5rem;">
+              <h3>Local Priority Preview</h3>
+              <span class="badge" id="totalSubmissionsCount" style="font-size:0.8rem; font-weight:700; color:var(--forest-800);">0 drafts</span>
+            </div>
+            <p style="font-size:0.88rem; color:var(--ink-500); margin:0.35rem 0 1.15rem;">
+              Local preview only. Entries are stored in this browser and are not shared across devices.
+            </p>
+            <div id="priorityTally"></div>
+
+            <div class="recent-notes">
+              <span class="sub-label">Recent Message Drafts</span>
+              <div id="recentNotesList"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Your Community -->
+    <section id="community" class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">One Home, Three Towns</span>
+          <h2>Your Community</h2>
+          <p>
+            Ifon-Osun, Erin-Osun, and Ilobu each hold an equal voice—with year-end town halls in every community and ongoing ward coordination.
+          </p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Select Community">
+          <button type="button" class="tab-btn" role="tab" id="tab-ifon" aria-selected="true" data-town="Ifon-Osun">Ifon-Osun</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-erin" aria-selected="false" data-town="Erin-Osun">Erin-Osun</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-ilobu" aria-selected="false" data-town="Ilobu">Ilobu</button>
+        </div>
+
+        <div class="community-panel" id="communityPanel" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- The Plan (PEACE) + Full Manifesto -->
+    <section id="the-plan" class="section section--forest">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">PEACE Manifesto • 2027–2031</span>
+          <h2>The Plan: Five Commitments</h2>
+          <p>
+            Peace first, then everything peace makes possible: empowering women and widows, advancing youth, completing community projects, and guaranteeing an equal voice.
+          </p>
+          <a class="btn btn--primary btn--sm" href="./Manifeso.pdf" target="_blank" rel="noopener noreferrer">
+            View or Download the Full PEACE Manifesto (PDF)
+          </a>
+        </div>
+
+        <div class="pillars-grid" id="pillarsGrid"></div>
+
+        <div class="pillar-detail" id="pillarDetail" aria-live="polite"></div>
+
+        <div id="full-manifesto" class="manifesto-box">
+          <button type="button" class="manifesto-toggle" id="manifestoToggle" aria-expanded="false" aria-controls="manifestoBody">
+            <span>Read Full PEACE Manifesto Summary (Letter, 3 House Roles, Delivery &amp; Pledge)</span>
+            <span id="manifestoChevron" aria-hidden="true">+</span>
+          </button>
+          <div class="manifesto-body" id="manifestoBody" hidden>
+            <p style="margin-top:0; color:var(--ink-700);">
+              <strong>A Letter to the People:</strong> GN Adekunle grew up in Irepodun/Orolu, attended public primary and community grammar schools, and built a career from the ground up. Because his family lives here, peace and progress in Ifon-Osun, Erin-Osun, and Ilobu are personal.
+            </p>
+
+            <div class="manifesto-grid">
+              <div class="manifesto-block">
+                <span class="sub-label">The Job: Three Roles</span>
+                <ul class="clean-list">
+                  <li><strong>Make Laws:</strong> Sponsor and support bills protecting land, keeping school fees within reach, backing women and youth, and keeping public funds working for residents.</li>
+                  <li><strong>Oversee Government:</strong> Question ministries, follow the state budget, and inspect project sites so approved allocations reach Irepodun/Orolu.</li>
+                  <li><strong>Represent You:</strong> Stay present across all three towns and carry constituency priorities to Osogbo, the Governor’s office, House of Representatives, and Senate.</li>
+                </ul>
+              </div>
+
+              <div class="manifesto-block">
+                <span class="sub-label">Why GN Adekunle</span>
+                <ul class="clean-list">
+                  <li>Raised in Ilobu with deep roots across the constituency; over a decade working with government while earning a degree full-time alongside family and work.</li>
+                  <li>Former Managing Director &amp; CEO of a co-founded tech company; certified project manager who overhauled a payroll system and oversaw systems processing billions of naira.</li>
+                  <li>Grassroots mobiliser with existing working relationships across federal and state tiers of government.</li>
+                </ul>
+              </div>
+
+              <div class="manifesto-block">
+                <span class="sub-label">How I Will Deliver &amp; Pledge</span>
+                <ul class="clean-list">
+                  <li><strong>Be Present &amp; Report Back:</strong> Annual year-end town halls in Ifon-Osun, Erin-Osun, and Ilobu, plus a published record/communiqué within seven days.</li>
+                  <li><strong>Track Projects:</strong> Maintain a public project list, visit sites personally, and report what worked, what stalled, and why.</li>
+                  <li><strong>Core Pledge:</strong> Serve with integrity and transparency, remain accessible beyond election season, and fight for a fair share of development.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ask GN -->
+    <section id="ask-gn" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Straight Answers</span>
+          <h2>Ask GN: Frequently Asked Questions</h2>
+          <p>Answers grounded directly in the 2027–2031 PEACE Manifesto.</p>
+        </div>
+
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- Meet Me -->
+    <section id="meet-me" class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">On the Ground</span>
+          <h2>Meet Me, Volunteer &amp; Get Ready to Vote</h2>
+          <p>
+            Join listening sessions, the annual Youth Peace Summit, and year-end town halls across Ifon-Osun, Erin-Osun, and Ilobu.
+          </p>
+        </div>
+
+        <div class="meet-grid">
+          <div class="card">
+            <span class="sub-label">Listening &amp; Town Halls</span>
+            <h3>Sessions &amp; Summits</h3>
+            <ul class="clean-list">
+              <li><strong>Listening Sessions:</strong> Regular ward &amp; community stops across Ifon-Osun, Erin-Osun, and Ilobu (<em>next dates to be confirmed</em>).</li>
+              <li><strong>Youth Peace Summit:</strong> Annual gathering uniting young people from all three communities to build lasting peace (2027–2031).</li>
+              <li><strong>Year-End Town Halls:</strong> One in each of the three towns every year, with a report/communiqué published within seven days.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <span class="sub-label">Mobilise Together</span>
+            <h3>Volunteer With PEACE</h3>
+            <p style="color:var(--ink-700); font-size:0.93rem; margin-top:0.25rem;">
+              Help coordinate listening sessions, youth mentorship, women’s outreach, or community project tracking in your ward.
+            </p>
+            <form id="volunteerForm">
+              <div class="field">
+                <label for="volName">Full Name</label>
+                <input type="text" id="volName" maxlength="100" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label for="volPhone">Phone / WhatsApp</label>
+                <input type="tel" id="volPhone" maxlength="30" placeholder="0803 000 0000" required />
+              </div>
+              <div class="field">
+                <label for="volTown">Preferred Town</label>
+                <select id="volTown">
+                  <option value="Ifon-Osun">Ifon-Osun</option>
+                  <option value="Erin-Osun">Erin-Osun</option>
+                  <option value="Ilobu">Ilobu</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn--forest btn--sm">Sign Up to Volunteer</button>
+              <div id="volFeedback" class="feedback-banner" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="card">
+            <span class="sub-label">Direct Updates</span>
+            <h3>WhatsApp &amp; Constituency Desk</h3>
+            <p style="color:var(--ink-700); font-size:0.93rem; margin-top:0.25rem;">
+              Get town hall schedules, seven-day post-town-hall reports, and project status updates straight to your phone.
+            </p>
+            <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:1rem;">
+              <a href="https://wa.me/2349131449706?text=Hello%20GN%20Adekunle%20PEACE%20Team%2C%20I%20want%20updates%20for%20Irepodun%2FOrolu." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+                Join WhatsApp Updates
+              </a>
+              <a href="#speak-up" class="btn btn--outline btn--sm">Submit a Constituency Note</a>
+            </div>
+            <p style="font-size:0.78rem; color:var(--ink-500); margin-top:0.9rem;">
+              WhatsApp: +234 913 144 9706
+            </p>
+          </div>
+        </div>
+
+        <div class="pvc-banner" role="region" aria-label="PVC Voter Reminder">
+          <div>
+            <strong style="color:var(--forest-900); font-size:1.05rem; display:block;">PVC Reminder: Your Vote Shapes 2027–2031</strong>
+            <span style="color:var(--ink-700); font-size:0.92rem;">
+              Keep your Permanent Voter Card (PVC) safe, verify your registration status with INEC, and check official INEC schedules ahead of the 2027 elections.
+            </span>
+          </div>
+          <button type="button" class="btn btn--forest btn--sm" id="pvcChecklistBtn">Set Personal PVC Checklist</button>
+        </div>
+        <div id="pvcChecklistOutput" class="feedback-banner feedback-banner--success" style="margin-top:0.75rem;" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong style="color:#ffffff; font-family:var(--font-display); font-size:1.05rem;">GN Adekunle • PEACE Manifesto (2027–2031)</strong><br />
+        <span>Osun State House of Assembly • Irepodun/Orolu Constituency (Ifon-Osun • Erin-Osun • Ilobu)</span>
+      </div>
+      <div style="font-size:0.82rem;">
+        Peace first, then progress. • <a href="#top" style="text-decoration:underline;">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const STORAGE_KEY = "peace_irepodun_orolu_submissions_v2";
+      const WHATSAPP_NUMBER = "2349131449706";
+
+      function openWhatsAppMessage(message) {
+        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+        window.open(url, "_blank", "noopener,noreferrer");
+        return url;
+      }
+
+      function showWhatsAppReady(feedback, message, url) {
+        feedback.className = "feedback-banner feedback-banner--success is-visible";
+        feedback.textContent = `${message} Tap Send in WhatsApp to deliver it. If WhatsApp did not open, `;
+
+        const link = document.createElement("a");
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "open your message";
+        feedback.append(link);
+      }
+
+      const COMMUNITY_DATA = {
+        "Ifon-Osun": {
+          session: "Next Listening Session: Schedule to be announced (Ifon-Osun Ward Stop)",
+          coordinators: [
+            "Ifon-Osun Ward Mobilisation Lead (Coordinator slot — assign name)",
+            "Women & Widows Outreach Lead (Coordinator slot — assign name)",
+            "Youth & Skills Desk Lead (Coordinator slot — assign name)"
+          ],
+          concerns: [
+            "Roads & Market Access",
+            "Health Centres & Care",
+            "Peace, Security & Land"
+          ]
+        },
+        "Erin-Osun": {
+          session: "Next Listening Session: Schedule to be announced (Erin-Osun Ward Stop)",
+          coordinators: [
+            "Erin-Osun Ward Mobilisation Lead (Coordinator slot — assign name)",
+            "Micro-Enterprise & Cooperatives Lead (Coordinator slot — assign name)",
+            "Education & Parents Desk Lead (Coordinator slot — assign name)"
+          ],
+          concerns: [
+            "Interest-Free Micro-Loans",
+            "School Fees & Classrooms",
+            "Roads & Market Access"
+          ]
+        },
+        "Ilobu": {
+          session: "Next Listening Session: Schedule to be announced (Ilobu Ward Stop)",
+          coordinators: [
+            "Ilobu Ward Mobilisation Lead (Coordinator slot — assign name)",
+            "Youth Peace & ICT Desk Lead (Coordinator slot — assign name)",
+            "Community Projects Tracker Lead (Coordinator slot — assign name)"
+          ],
+          concerns: [
+            "Youth Skills & ICT",
+            "Health Centres & Care",
+            "School Fees & Classrooms"
+          ]
+        }
+      };
+
+      const PEACE_PILLARS = [
+        {
+          id: "P",
+          letter: "P",
+          title: "Peace and Unity",
+          short: "Work with traditional rulers and host an annual Youth Peace Summit.",
+          pledge: "Peace comes first because nothing else can grow without it. GN Adekunle will work hand-in-hand with the traditional rulers of Ifon-Osun, Erin-Osun, and Ilobu, hold a Youth Peace Summit every year, and support peaceful resolution of land and boundary disputes before violence occurs.",
+          measures: [
+            "Meetings with traditional rulers held and reported at the year-end town hall.",
+            "One Youth Peace Summit every year from 2027 to 2031 across all three towns.",
+            "No lives lost to land disputes; flare-ups brought to all three traditional rulers."
+          ]
+        },
+        {
+          id: "E1",
+          letter: "E",
+          title: "Empowering Women and Widows",
+          short: "Interest-free micro-loans, cooperative support, and disability inclusion.",
+          pledge: "Work with government, banks, and partners to bring interest-free micro-loan schemes, a Women’s Cooperative Fund, and business training—while ensuring start-up support and accessible public services for persons living with disabilities.",
+          measures: [
+            "Micro-loan schemes and cooperative support reported annually.",
+            "Business training sessions held in Ifon-Osun, Erin-Osun, and Ilobu.",
+            "Start-up support for persons living with disabilities and Assembly questions on women’s funds."
+          ]
+        },
+        {
+          id: "A",
+          letter: "A",
+          title: "Advancing Our Youth",
+          short: "Mentorship, skills-to-wealth with starter tools, scholarships, and ICT.",
+          pledge: "Build a mentorship network and Youth Skills-to-Wealth Scheme with starter tools, establish an open merit-based scholarship/bursary scheme, press for qualified teachers and affordable school fees, and work toward an ICT & Digital Training Centre and interest-free Youth Enterprise Fund.",
+          measures: [
+            "Mentorship matches and skills/starter-tool programmes reported each year.",
+            "Scholarships/bursaries and selection criteria published annually.",
+            "Assembly proposals on teachers, school fees, and youth-friendly laws shared with residents."
+          ]
+        },
+        {
+          id: "C",
+          letter: "C",
+          title: "Community Projects for All",
+          short: "Public project list, site visits, and completion follow-through.",
+          pledge: "Help attract projects and follow every approved project to completion—visiting sites, reporting findings, and pressing for upgraded health centres, rural access roads (farms-to-market and clinics/schools), and rebuilt classrooms.",
+          measures: [
+            "Public list of approved projects with status updates.",
+            "Site visits conducted and findings reported at town halls.",
+            "Delivered clinics, roads, and classrooms tracked by community."
+          ]
+        },
+        {
+          id: "E2",
+          letter: "E",
+          title: "Equal Voice",
+          short: "Annual year-end town halls in all three towns and advocacy at higher tiers.",
+          pledge: "Ensure Ifon-Osun, Erin-Osun, and Ilobu are heard together with no town left out—holding a year-end town hall in each community, publishing a report within seven days, keeping an accessible constituency office, and carrying needs to higher state and federal offices.",
+          measures: [
+            "One year-end town hall in each of the three communities every year.",
+            "Report and communiqué published within seven days of every town hall.",
+            "Open constituency office and annual report on engagements with higher offices."
+          ]
+        }
+      ];
+
+      const FAQS = [
+        {
+          q: "Will I only see you at election time?",
+          a: "No. The manifesto commits to an open, accessible constituency office, ongoing presence across Ifon-Osun, Erin-Osun, and Ilobu, an annual Youth Peace Summit, and a year-end town hall in each of the three communities every year—with a report published within seven days."
+        },
+        {
+          q: "How will you keep the peace across Ifon-Osun, Erin-Osun, and Ilobu?",
+          a: "Peace is the first pillar because schools, clinics, roads, and livelihoods cannot thrive without it. GN Adekunle pledges to meet traditional rulers regularly, hold an annual Youth Peace Summit across all three towns, and encourage peaceful resolution of land and boundary disputes."
+        },
+        {
+          q: "How can residents check whether promises and projects are actually happening?",
+          a: "The plan sets out a public project list, personal site visits, seven-day post-town-hall reports/communiqués, and annual year-end town halls where GN Adekunle accounts for what was done, what was not done, and why."
+        },
+        {
+          q: "What is your background before running for the House of Assembly?",
+          a: "Grew up in Ilobu, attended public primary and community grammar schools, worked with government for over a decade while earning a degree full-time alongside family and work, co-founded a tech company and served as its Managing Director & CEO, and is a certified project manager experienced with large-scale systems."
+        },
+        {
+          q: "What does a House of Assembly member actually do for our constituency?",
+          a: "Three core jobs: making laws (including state budget bills), overseeing government ministries and project execution so allocations reach Irepodun/Orolu, and representing residents’ needs in Osogbo and to federal/state partners."
+        }
+      ];
+
+      function loadSubmissions() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return [];
+          const parsed = JSON.parse(raw);
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (_) {
+          return [];
+        }
+      }
+
+      function saveSubmissions(list) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+        } catch (_) {
+          // Ignore storage quota errors in restricted modes
+        }
+      }
+
+      let submissions = loadSubmissions();
+
+      function renderTally() {
+        const tallyEl = document.getElementById("priorityTally");
+        const countEl = document.getElementById("totalSubmissionsCount");
+        const notesEl = document.getElementById("recentNotesList");
+
+        const counts = new Map();
+        document.querySelectorAll("#priorityChips .chip-btn").forEach((btn) => {
+          counts.set(btn.dataset.priority, 0);
+        });
+
+        submissions.forEach((item) => {
+          (item.priorities || []).forEach((p) => {
+            counts.set(p, (counts.get(p) || 0) + 1);
+          });
+        });
+
+        const maxCount = Math.max(1, ...counts.values());
+        const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1]);
+
+        tallyEl.innerHTML = sorted
+          .map(([label, val]) => {
+            const pct = Math.round((val / maxCount) * 100);
+            return `
+              <div class="tally-item">
+                <div class="tally-item__top">
+                  <span>${escapeHtml(label)}</span>
+                  <span>${val}</span>
+                </div>
+                <div class="tally-bar" aria-hidden="true">
+                  <div class="tally-bar__fill" style="width:${pct}%"></div>
+                </div>
+              </div>
+            `;
+          })
+          .join("");
+
+        countEl.textContent = `${submissions.length} drafts`;
+
+        notesEl.innerHTML = submissions
+          .slice(0, 4)
+          .map((item) => {
+            const who = item.name ? `${escapeHtml(item.name)} (${escapeHtml(item.town)})` : escapeHtml(item.town);
+            return `
+              <div class="note-item">
+                <div class="note-item__meta">
+                  <span>${who}</span>
+                  <span>${escapeHtml(item.phone)}</span>
+                </div>
+                <div>${escapeHtml(item.note)}</div>
+              </div>
+            `;
+          })
+          .join("");
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function initSpeakUp() {
+        const chips = document.querySelectorAll("#priorityChips .chip-btn");
+        chips.forEach((chip) => {
+          chip.addEventListener("click", () => {
+            const pressed = chip.getAttribute("aria-pressed") === "true";
+            chip.setAttribute("aria-pressed", String(!pressed));
+          });
+        });
+
+        const form = document.getElementById("speakUpForm");
+        const feedback = document.getElementById("speakFeedback");
+
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const selected = [...document.querySelectorAll('#priorityChips .chip-btn[aria-pressed="true"]')].map(
+            (b) => b.dataset.priority
+          );
+          const town = document.getElementById("residentTown").value;
+          const phone = document.getElementById("residentPhone").value.trim();
+          const name = document.getElementById("residentName").value.trim();
+          const note = document.getElementById("residentNote").value.trim();
+
+          feedback.className = "feedback-banner is-visible";
+
+          if (!selected.length) {
+            feedback.classList.add("feedback-banner--error");
+            feedback.textContent = "Please select at least one priority before sending.";
+            return;
+          }
+          if (!phone || phone.length < 7) {
+            feedback.classList.add("feedback-banner--error");
+            feedback.textContent = "Please enter a valid phone number so your submission is complete.";
+            return;
+          }
+          if (!note) {
+            feedback.classList.add("feedback-banner--error");
+            feedback.textContent = "Please add a short note about what matters to you.";
+            return;
+          }
+
+          const whatsappMessage = [
+            "Hello GN Adekunle PEACE Team, I want to share a constituency priority.",
+            "",
+            `Community: ${town}`,
+            `Name: ${name || "Not provided"}`,
+            `Phone: ${phone}`,
+            `Priorities: ${selected.join(", ")}`,
+            `Note: ${note}`
+          ].join("\n");
+          const whatsappUrl = openWhatsAppMessage(whatsappMessage);
+
+          submissions.unshift({
+            id: String(Date.now()),
+            priorities: selected,
+            town,
+            phone,
+            name,
+            note,
+            createdAt: new Date().toISOString()
+          });
+
+          saveSubmissions(submissions);
+          renderTally();
+          showWhatsAppReady(
+            feedback,
+            `Thank you${name ? ", " + name : ""}. Your priority message is ready.`,
+            whatsappUrl
+          );
+        });
+
+        document.getElementById("exportCsvBtn").addEventListener("click", () => {
+          const rows = [
+            ["ID", "Town", "Name", "Phone", "Priorities", "Note", "Timestamp"],
+            ...submissions.map((s) => [
+              s.id,
+              s.town,
+              s.name || "",
+              s.phone,
+              (s.priorities || []).join(" | "),
+              s.note,
+              s.createdAt || ""
+            ])
+          ];
+          const csv = rows
+            .map((r) => r.map((cell) => `"${String(cell).replace(/"/g, '""')}"`).join(","))
+            .join("\n");
+          const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement("a");
+          link.href = url;
+          link.download = "irepodun-orolu-priorities.csv";
+          link.click();
+          URL.revokeObjectURL(url);
+        });
+
+        renderTally();
+      }
+
+      function initCommunityTabs() {
+        const tabs = document.querySelectorAll(".tab-btn");
+        const panel = document.getElementById("communityPanel");
+
+        function renderTown(town) {
+          const data = COMMUNITY_DATA[town];
+          if (!data) return;
+          panel.innerHTML = `
+            <div class="card">
+              <span class="sub-label">Next Listening Session</span>
+              <h3>${escapeHtml(town)}</h3>
+              <p style="color:var(--ink-700); margin-top:0.5rem;">${escapeHtml(data.session)}</p>
+              <p style="font-size:0.86rem; color:var(--ink-500);">
+                Open to residents across all wards, with notes feeding directly into constituency planning and year-end town halls.
+              </p>
+            </div>
+            <div class="card">
+              <span class="sub-label">Ward Coordinators</span>
+              <h3>${escapeHtml(town)} Team</h3>
+              <ul class="clean-list">
+                ${data.coordinators.map((c) => `<li>${escapeHtml(c)}</li>`).join("")}
+              </ul>
+            </div>
+            <div class="card">
+              <span class="sub-label">Top Concerns</span>
+              <h3>Priority Focus</h3>
+              <ul class="clean-list">
+                ${data.concerns.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
+              </ul>
+            </div>
+          `;
+        }
+
+        tabs.forEach((tab) => {
+          tab.addEventListener("click", () => {
+            tabs.forEach((t) => t.setAttribute("aria-selected", "false"));
+            tab.setAttribute("aria-selected", "true");
+            renderTown(tab.dataset.town);
+          });
+        });
+
+        renderTown("Ifon-Osun");
+      }
+
+      function initPillars() {
+        const grid = document.getElementById("pillarsGrid");
+        const detail = document.getElementById("pillarDetail");
+        let activeId = "P";
+
+        function render() {
+          grid.innerHTML = PEACE_PILLARS.map((p) => `
+            <button type="button" class="pillar-card ${p.id === activeId ? "is-selected" : ""}" data-id="${p.id}">
+              <span class="pillar-card__letter" aria-hidden="true">${p.letter}</span>
+              <h3>${escapeHtml(p.title)}</h3>
+              <p>${escapeHtml(p.short)}</p>
+            </button>
+          `).join("");
+
+          const current = PEACE_PILLARS.find((p) => p.id === activeId) || PEACE_PILLARS[0];
+          detail.innerHTML = `
+            <div>
+              <span class="eyebrow">${escapeHtml(current.letter)} — PEACE Pillar</span>
+              <h3 style="margin-top:0.65rem; font-size:1.5rem;">${escapeHtml(current.title)}</h3>
+              <p style="color:var(--ink-700); margin-top:0.65rem;">${escapeHtml(current.pledge)}</p>
+              <div style="margin-top:1.1rem; display:flex; flex-wrap:wrap; gap:0.6rem;">
+                <a href="#full-manifesto" class="btn btn--forest btn--sm" id="openManifestoFromPillar">Read Full Manifesto</a>
+                <a href="#speak-up" class="btn btn--outline btn--sm">Flag This Priority</a>
+              </div>
+            </div>
+            <div class="measure-box">
+              <span class="sub-label">How You Will Measure Me</span>
+              <ul class="clean-list" style="margin-top:0.35rem;">
+                ${current.measures.map((m) => `<li>${escapeHtml(m)}</li>`).join("")}
+              </ul>
+            </div>
+          `;
+
+          grid.querySelectorAll(".pillar-card").forEach((card) => {
+            card.addEventListener("click", () => {
+              activeId = card.dataset.id;
+              render();
+            });
+          });
+
+          const openBtn = document.getElementById("openManifestoFromPillar");
+          if (openBtn) {
+            openBtn.addEventListener("click", () => {
+              setManifestoOpen(true);
+            });
+          }
+        }
+
+        document.querySelectorAll("[data-pillar-jump]").forEach((el) => {
+          el.addEventListener("click", () => {
+            activeId = el.dataset.pillarJump;
+            render();
+          });
+        });
+
+        render();
+      }
+
+      const manifestoToggle = document.getElementById("manifestoToggle");
+      const manifestoBody = document.getElementById("manifestoBody");
+      const manifestoChevron = document.getElementById("manifestoChevron");
+
+      function setManifestoOpen(open) {
+        manifestoToggle.setAttribute("aria-expanded", String(open));
+        manifestoBody.hidden = !open;
+        manifestoChevron.textContent = open ? "−" : "+";
+      }
+
+      manifestoToggle.addEventListener("click", () => {
+        const isOpen = manifestoToggle.getAttribute("aria-expanded") === "true";
+        setManifestoOpen(!isOpen);
+      });
+
+      function initFaq() {
+        const list = document.getElementById("faqList");
+        list.innerHTML = FAQS.map((item, idx) => `
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="${idx === 0 ? "true" : "false"}" aria-controls="faq-panel-${idx}" id="faq-btn-${idx}">
+              <span>${escapeHtml(item.q)}</span>
+              <span aria-hidden="true">${idx === 0 ? "−" : "+"}</span>
+            </button>
+            <div class="faq-a" id="faq-panel-${idx}" role="region" aria-labelledby="faq-btn-${idx}" ${idx === 0 ? "" : "hidden"}>
+              ${escapeHtml(item.a)}
+            </div>
+          </div>
+        `).join("");
+
+        list.querySelectorAll(".faq-q").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const expanded = btn.getAttribute("aria-expanded") === "true";
+            const panel = document.getElementById(btn.getAttribute("aria-controls"));
+            btn.setAttribute("aria-expanded", String(!expanded));
+            btn.lastElementChild.textContent = expanded ? "+" : "−";
+            panel.hidden = expanded;
+          });
+        });
+      }
+
+      function initMeetMe() {
+        const volForm = document.getElementById("volunteerForm");
+        const volFeedback = document.getElementById("volFeedback");
+
+        volForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const name = document.getElementById("volName").value.trim();
+          const phone = document.getElementById("volPhone").value.trim();
+          const town = document.getElementById("volTown").value;
+          const whatsappMessage = [
+            "Hello GN Adekunle PEACE Team, I would like to volunteer.",
+            "",
+            `Name: ${name}`,
+            `Phone: ${phone}`,
+            `Preferred community: ${town}`
+          ].join("\n");
+          const whatsappUrl = openWhatsAppMessage(whatsappMessage);
+          showWhatsAppReady(
+            volFeedback,
+            `Thank you, ${name}. Your volunteer message is ready.`,
+            whatsappUrl
+          );
+        });
+
+        const pvcBtn = document.getElementById("pvcChecklistBtn");
+        const pvcOut = document.getElementById("pvcChecklistOutput");
+        pvcBtn.addEventListener("click", () => {
+          pvcOut.classList.add("is-visible");
+          pvcOut.textContent = "PVC Checklist: 1) Locate your PVC in a safe dry place. 2) Check your polling unit details on official INEC channels. 3) Plan ahead for election day in 2027.";
+        });
+      }
+
+      function initNav() {
+        const burger = document.getElementById("burgerBtn");
+        const navLinks = document.getElementById("navLinks");
+
+        burger.addEventListener("click", () => {
+          const open = navLinks.classList.toggle("is-open");
+          burger.setAttribute("aria-expanded", String(open));
+        });
+
+        navLinks.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            navLinks.classList.remove("is-open");
+            burger.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      initNav();
+      initSpeakUp();
+      initCommunityTabs();
+      initPillars();
+      initFaq();
+      initMeetMe();
+    })();
+  </script>
+</body>
+</html>
