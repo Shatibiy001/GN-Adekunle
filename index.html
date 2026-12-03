@@ -14,9 +14,12 @@
       --forest-800: #0f3d2e;
       --forest-700: #16543f;
       --forest-100: #e7f2ed;
+      --navy-900: #131d31;
+      --navy-800: #1c2b47;
+      --navy-700: #283c61;
       --gold-600: #a87118;
       --gold-500: #c68b2c;
-      --gold-400: #dfa542;
+      --gold-400: #e0a846;
       --gold-100: #fbf3e4;
       --ivory-50: #faf8f3;
       --ivory-100: #f3efe6;
@@ -28,9 +31,9 @@
       --radius-sm: 8px;
       --radius-md: 14px;
       --radius-lg: 22px;
-      --shadow-sm: 0 2px 10px rgba(11, 43, 32, 0.05);
-      --shadow-md: 0 12px 32px rgba(11, 43, 32, 0.09);
-      --shadow-lg: 0 22px 48px rgba(11, 43, 32, 0.14);
+      --shadow-sm: 0 2px 10px rgba(19, 29, 49, 0.05);
+      --shadow-md: 0 12px 32px rgba(19, 29, 49, 0.09);
+      --shadow-lg: 0 22px 48px rgba(19, 29, 49, 0.14);
       --font-display: "Fraunces", Georgia, serif;
       --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --max-w: 1180px;
@@ -124,14 +127,20 @@
       border-block: 1px solid var(--border);
     }
 
-    .section--forest {
-      background: linear-gradient(155deg, var(--forest-900) 0%, var(--forest-800) 100%);
-      color: #f4f8f5;
+    .section--plan {
+      background: linear-gradient(155deg, var(--navy-900) 0%, var(--navy-800) 100%);
+      color: #f3f5f8;
     }
 
-    .section--forest h2,
-    .section--forest h3 {
+    .section--plan h2,
+    .section--plan h3 {
       color: #ffffff;
+    }
+
+    .section--plan .eyebrow {
+      background: rgba(224, 168, 70, 0.14);
+      color: var(--gold-400);
+      border-color: rgba(224, 168, 70, 0.35);
     }
 
     .section-header {
@@ -144,11 +153,10 @@
       color: var(--ink-700);
     }
 
-    .section--forest .section-header p {
-      color: rgba(244, 248, 245, 0.84);
+    .section--plan .section-header p {
+      color: rgba(243, 245, 248, 0.85);
     }
 
-    /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -188,6 +196,16 @@
       background: var(--forest-700);
     }
 
+    .btn--navy {
+      background: var(--navy-800);
+      color: #ffffff;
+      border-color: var(--navy-800);
+    }
+
+    .btn--navy:hover {
+      background: var(--navy-700);
+    }
+
     .btn--outline {
       background: transparent;
       color: var(--forest-900);
@@ -199,22 +217,11 @@
       background: var(--forest-100);
     }
 
-    .btn--ghost-light {
-      background: rgba(255, 255, 255, 0.08);
-      color: #ffffff;
-      border-color: rgba(255, 255, 255, 0.28);
-    }
-
-    .btn--ghost-light:hover {
-      background: rgba(255, 255, 255, 0.16);
-    }
-
     .btn--sm {
       padding: 0.52rem 0.9rem;
       font-size: 0.86rem;
     }
 
-    /* Navbar */
     .navbar {
       position: sticky;
       top: 0;
@@ -329,7 +336,6 @@
       }
     }
 
-    /* Hero */
     .hero {
       padding: clamp(2.5rem, 5vw, 4.5rem) 0 clamp(3rem, 5.5vw, 4.75rem);
       background:
@@ -369,43 +375,72 @@
       margin-bottom: 1.75rem;
     }
 
+    /* Prominent Badge-Style PEACE Strip */
     .peace-strip {
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 0.55rem;
+      gap: 0.7rem;
+      margin-top: 0.25rem;
     }
 
-    @media (max-width: 640px) {
+    @media (max-width: 780px) {
+      .peace-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 480px) {
       .peace-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
     .peace-pill {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 0.6rem 0.65rem;
-      box-shadow: var(--shadow-sm);
-      transition: border-color var(--transition), transform var(--transition);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5rem;
+      background: linear-gradient(180deg, #ffffff 0%, #f7f4ec 100%);
+      border: 1px solid rgba(15, 61, 46, 0.16);
+      border-top: 3px solid var(--gold-500);
+      border-radius: 12px;
+      padding: 0.85rem 0.8rem;
+      box-shadow: 0 6px 18px rgba(11, 43, 32, 0.08);
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
     }
 
     .peace-pill:hover {
-      border-color: var(--gold-500);
-      transform: translateY(-2px);
+      border-color: var(--forest-700);
+      border-top-color: var(--forest-800);
+      box-shadow: 0 14px 26px rgba(11, 43, 32, 0.15);
+      transform: translateY(-4px);
     }
 
     .peace-pill__letter {
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--forest-800) 0%, var(--forest-900) 100%);
+      color: var(--gold-400);
       font-family: var(--font-display);
       font-weight: 700;
       font-size: 1.15rem;
-      color: var(--forest-800);
-      display: block;
+      line-height: 1;
+      box-shadow: 0 4px 10px rgba(11, 43, 32, 0.22);
+      transition: background var(--transition), color var(--transition), transform var(--transition);
+    }
+
+    .peace-pill:hover .peace-pill__letter {
+      background: linear-gradient(135deg, var(--gold-500) 0%, var(--gold-600) 100%);
+      color: #ffffff;
+      transform: scale(1.06);
     }
 
     .peace-pill__label {
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: var(--ink-700);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--forest-900);
       line-height: 1.25;
+      letter-spacing: -0.01em;
     }
 
     .portrait-card {
@@ -456,7 +491,6 @@
       font-weight: 600;
     }
 
-    /* Speak Up */
     .speak-grid {
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
@@ -474,6 +508,16 @@
       border-radius: var(--radius-md);
       padding: clamp(1.35rem, 2.5vw, 2rem);
       box-shadow: var(--shadow-sm);
+    }
+
+    .card--navy {
+      background: var(--navy-900);
+      border-color: var(--navy-800);
+      color: #ffffff;
+    }
+
+    .card--navy h3 {
+      color: #ffffff;
     }
 
     .priority-chips {
@@ -619,30 +663,37 @@
       margin-bottom: 0.25rem;
     }
 
-    /* Community Tabs */
-    .tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-bottom: 1.5rem;
+    .town-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1.65rem;
+      background: var(--surface);
+      border-radius: var(--radius-sm) var(--radius-sm) 0 0;
     }
 
-    .tab-btn {
-      padding: 0.68rem 1.25rem;
-      border-radius: var(--radius-sm);
-      border: 1.5px solid var(--border);
-      background: var(--surface);
+    .town-tab {
+      position: relative;
+      padding: 1rem 0.75rem;
+      background: transparent;
+      border: none;
+      border-bottom: 3px solid transparent;
+      font-family: var(--font-display);
+      font-size: clamp(1rem, 1.5vw, 1.2rem);
       font-weight: 700;
       color: var(--ink-700);
       cursor: pointer;
-      transition: all var(--transition);
+      transition: color var(--transition), border-color var(--transition), background-color var(--transition);
     }
 
-    .tab-btn[aria-selected="true"] {
-      background: var(--forest-800);
-      border-color: var(--forest-800);
-      color: #ffffff;
-      box-shadow: var(--shadow-sm);
+    .town-tab:hover {
+      color: var(--navy-900);
+      background: rgba(198, 139, 44, 0.05);
+    }
+
+    .town-tab[aria-selected="true"] {
+      color: var(--navy-900);
+      border-bottom-color: var(--gold-500);
     }
 
     .community-panel {
@@ -656,13 +707,17 @@
     }
 
     .sub-label {
-      font-size: 0.75rem;
+      font-size: 0.78rem;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.07em;
-      color: var(--gold-600);
-      margin-bottom: 0.45rem;
-      display: block;
+      color: var(--ink-700);
+      margin-bottom: 0.55rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .card--navy .sub-label {
+      color: var(--gold-400);
     }
 
     .clean-list {
@@ -673,7 +728,6 @@
 
     .clean-list li { margin-bottom: 0.45rem; }
 
-    /* Five PEACE Pillars */
     .pillars-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -720,7 +774,7 @@
     .pillar-card p {
       margin: 0;
       font-size: 0.88rem;
-      color: rgba(244, 248, 245, 0.82);
+      color: rgba(243, 245, 248, 0.82);
     }
 
     .pillar-detail {
@@ -745,13 +799,13 @@
       padding: 1.1rem;
     }
 
-    /* Full Manifesto Accordion */
     .manifesto-box {
       margin-top: 2rem;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
       overflow: hidden;
+      color: var(--ink-900);
     }
 
     .manifesto-toggle {
@@ -765,7 +819,7 @@
       border: none;
       font-weight: 700;
       font-size: 1.02rem;
-      color: var(--forest-900);
+      color: var(--navy-900);
       cursor: pointer;
       text-align: left;
     }
@@ -789,7 +843,6 @@
       padding: 1.1rem;
     }
 
-    /* Ask GN FAQ */
     .faq-list {
       display: grid;
       gap: 0.85rem;
@@ -826,34 +879,47 @@
       padding-top: 0.9rem;
     }
 
-    /* Meet Me */
-    .meet-grid {
+    .meet-layout {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.35rem;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2rem;
+      align-items: start;
     }
 
     @media (max-width: 900px) {
-      .meet-grid { grid-template-columns: 1fr; }
+      .meet-layout { grid-template-columns: 1fr; }
     }
 
-    .pvc-banner {
-      margin-top: 1.75rem;
-      background: var(--gold-100);
-      border: 1.5px solid rgba(198, 139, 44, 0.4);
-      border-radius: var(--radius-md);
-      padding: 1.25rem 1.5rem;
+    .schedule-row {
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
       justify-content: space-between;
+      align-items: baseline;
       gap: 1rem;
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border);
     }
 
-    /* Footer */
+    .schedule-row:last-child {
+      border-bottom: none;
+    }
+
+    .right-stack {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .pvc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy-800);
+      border-radius: var(--radius-md);
+      padding: 1.45rem;
+      box-shadow: var(--shadow-sm);
+    }
+
     .footer {
-      background: var(--forest-900);
-      color: rgba(244, 248, 245, 0.82);
+      background: var(--navy-900);
+      color: rgba(243, 245, 248, 0.84);
       padding: 2.5rem 0;
       font-size: 0.9rem;
     }
@@ -864,15 +930,6 @@
       justify-content: space-between;
       align-items: center;
       gap: 1rem;
-    }
-
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
     }
   </style>
 </head>
@@ -958,7 +1015,6 @@
               <div class="portrait-card__name">GN Adekunle</div>
               <div class="portrait-card__meta">Irepodun/Orolu Constituency • 2027–2031</div>
             </div>
-            <span class="eyebrow">Peace First</span>
           </div>
         </aside>
       </div>
@@ -971,7 +1027,7 @@
           <span class="eyebrow">Resident Voice</span>
           <h2>Speak Up: What Matters Most to Your Household?</h2>
           <p>
-            Select your priorities, choose your town, and add your details. Submitting opens a prefilled WhatsApp message to the campaign; tap Send in WhatsApp to deliver it. The tally is only a local preview on this device, not a campaign-wide count.
+            Feeling the pressure of school fees, healthcare, roads, or making ends meet? Tell us what you're facing—select your priorities, choose your town, and enter your details to open a prefilled WhatsApp message and tap Send. (The tally beside it is a local preview on this device only.)
           </p>
         </div>
 
@@ -1052,10 +1108,10 @@
           </p>
         </div>
 
-        <div class="tabs" role="tablist" aria-label="Select Community">
-          <button type="button" class="tab-btn" role="tab" id="tab-ifon" aria-selected="true" data-town="Ifon-Osun">Ifon-Osun</button>
-          <button type="button" class="tab-btn" role="tab" id="tab-erin" aria-selected="false" data-town="Erin-Osun">Erin-Osun</button>
-          <button type="button" class="tab-btn" role="tab" id="tab-ilobu" aria-selected="false" data-town="Ilobu">Ilobu</button>
+        <div class="town-tabs" role="tablist" aria-label="Select Community">
+          <button type="button" class="town-tab" role="tab" id="tab-ifon" aria-selected="true" data-town="Ifon-Osun">Ifon-Osun</button>
+          <button type="button" class="town-tab" role="tab" id="tab-erin" aria-selected="false" data-town="Erin-Osun">Erin-Osun</button>
+          <button type="button" class="town-tab" role="tab" id="tab-ilobu" aria-selected="false" data-town="Ilobu">Ilobu</button>
         </div>
 
         <div class="community-panel" id="communityPanel" role="tabpanel" aria-live="polite"></div>
@@ -1063,7 +1119,7 @@
     </section>
 
     <!-- The Plan (PEACE) + Full Manifesto -->
-    <section id="the-plan" class="section section--forest">
+    <section id="the-plan" class="section section--plan">
       <div class="container">
         <div class="section-header">
           <span class="eyebrow">PEACE Manifesto • 2027–2031</span>
@@ -1071,9 +1127,11 @@
           <p>
             Peace first, then everything peace makes possible: empowering women and widows, advancing youth, completing community projects, and guaranteeing an equal voice.
           </p>
-          <a class="btn btn--primary btn--sm" href="./Manifeso.pdf" target="_blank" rel="noopener noreferrer">
-            View or Download the Full PEACE Manifesto (PDF)
-          </a>
+          <div style="margin-top:1.15rem;">
+            <a class="btn btn--primary btn--sm" href="./Manifeso.pdf" target="_blank" rel="noopener noreferrer">
+              View or Download the Full PEACE Manifesto (PDF)
+            </a>
+          </div>
         </div>
 
         <div class="pillars-grid" id="pillarsGrid"></div>
@@ -1136,84 +1194,99 @@
       </div>
     </section>
 
-    <!-- Meet Me -->
+    <!-- Meet Me & PVC Section -->
     <section id="meet-me" class="section section--alt">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">On the Ground</span>
-          <h2>Meet Me, Volunteer &amp; Get Ready to Vote</h2>
+          <span class="eyebrow">Meet Me</span>
+          <h2>Come and hold me to it</h2>
           <p>
-            Join listening sessions, the annual Youth Peace Summit, and year-end town halls across Ifon-Osun, Erin-Osun, and Ilobu.
+            Consistent presence across Ifon-Osun, Erin-Osun, and Ilobu—through listening sessions, the Youth Peace Summit, and annual town halls.
           </p>
         </div>
 
-        <div class="meet-grid">
+        <div class="meet-layout">
           <div class="card">
-            <span class="sub-label">Listening &amp; Town Halls</span>
-            <h3>Sessions &amp; Summits</h3>
-            <ul class="clean-list">
-              <li><strong>Listening Sessions:</strong> Regular ward &amp; community stops across Ifon-Osun, Erin-Osun, and Ilobu (<em>next dates to be confirmed</em>).</li>
-              <li><strong>Youth Peace Summit:</strong> Annual gathering uniting young people from all three communities to build lasting peace (2027–2031).</li>
-              <li><strong>Year-End Town Halls:</strong> One in each of the three towns every year, with a report/communiqué published within seven days.</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <span class="sub-label">Mobilise Together</span>
-            <h3>Volunteer With PEACE</h3>
-            <p style="color:var(--ink-700); font-size:0.93rem; margin-top:0.25rem;">
-              Help coordinate listening sessions, youth mentorship, women’s outreach, or community project tracking in your ward.
-            </p>
-            <form id="volunteerForm">
-              <div class="field">
-                <label for="volName">Full Name</label>
-                <input type="text" id="volName" maxlength="100" placeholder="Your name" required />
+            <div class="schedule-row">
+              <div>
+                <strong style="color:var(--navy-900); display:block;">Listening sessions</strong>
+                <span style="font-size:0.9rem; color:var(--ink-500);">Across all three communities</span>
               </div>
-              <div class="field">
-                <label for="volPhone">Phone / WhatsApp</label>
-                <input type="tel" id="volPhone" maxlength="30" placeholder="0803 000 0000" required />
-              </div>
-              <div class="field">
-                <label for="volTown">Preferred Town</label>
-                <select id="volTown">
-                  <option value="Ifon-Osun">Ifon-Osun</option>
-                  <option value="Erin-Osun">Erin-Osun</option>
-                  <option value="Ilobu">Ilobu</option>
-                </select>
-              </div>
-              <button type="submit" class="btn btn--forest btn--sm">Sign Up to Volunteer</button>
-              <div id="volFeedback" class="feedback-banner" role="status" aria-live="polite"></div>
-            </form>
-          </div>
-
-          <div class="card">
-            <span class="sub-label">Direct Updates</span>
-            <h3>WhatsApp &amp; Constituency Desk</h3>
-            <p style="color:var(--ink-700); font-size:0.93rem; margin-top:0.25rem;">
-              Get town hall schedules, seven-day post-town-hall reports, and project status updates straight to your phone.
-            </p>
-            <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:1rem;">
-              <a href="https://wa.me/2349131449706?text=Hello%20GN%20Adekunle%20PEACE%20Team%2C%20I%20want%20updates%20for%20Irepodun%2FOrolu." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
-                Join WhatsApp Updates
-              </a>
-              <a href="#speak-up" class="btn btn--outline btn--sm">Submit a Constituency Note</a>
+              <span style="font-size:0.88rem; font-weight:700; color:var(--ink-700);">[Dates to be announced]</span>
             </div>
-            <p style="font-size:0.78rem; color:var(--ink-500); margin-top:0.9rem;">
-              WhatsApp: +234 913 144 9706
-            </p>
-          </div>
-        </div>
 
-        <div class="pvc-banner" role="region" aria-label="PVC Voter Reminder">
-          <div>
-            <strong style="color:var(--forest-900); font-size:1.05rem; display:block;">PVC Reminder: Your Vote Shapes 2027–2031</strong>
-            <span style="color:var(--ink-700); font-size:0.92rem;">
-              Keep your Permanent Voter Card (PVC) safe, verify your registration status with INEC, and check official INEC schedules ahead of the 2027 elections.
-            </span>
+            <div class="schedule-row">
+              <div>
+                <strong style="color:var(--navy-900); display:block;">Youth Peace Summit</strong>
+                <span style="font-size:0.9rem; color:var(--ink-500);">Young people from Ifon-Osun, Erin-Osun and Ilobu</span>
+              </div>
+              <span style="font-size:0.88rem; font-weight:700; color:var(--ink-700);">[Date] • [Venue]</span>
+            </div>
+
+            <div class="schedule-row">
+              <div>
+                <strong style="color:var(--navy-900); display:block;">Year-end town halls</strong>
+                <span style="font-size:0.9rem; color:var(--ink-500);">One in each community, every year</span>
+              </div>
+              <span style="font-size:0.88rem; font-weight:700; color:var(--ink-700);">Calendar published in advance</span>
+            </div>
+
+            <div style="margin-top:1.35rem; padding-top:1.15rem; border-top:1px solid var(--border);">
+              <span class="sub-label">Volunteer With PEACE</span>
+              <form id="volunteerForm">
+                <div class="field-row">
+                  <div class="field" style="margin-bottom:0;">
+                    <label for="volName">Full Name</label>
+                    <input type="text" id="volName" placeholder="Your name" required />
+                  </div>
+                  <div class="field" style="margin-bottom:0;">
+                    <label for="volPhone">Phone / WhatsApp</label>
+                    <input type="tel" id="volPhone" placeholder="0803 000 0000" required />
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="volTown">Preferred Town</label>
+                  <select id="volTown">
+                    <option value="Ifon-Osun">Ifon-Osun</option>
+                    <option value="Erin-Osun">Erin-Osun</option>
+                    <option value="Ilobu">Ilobu</option>
+                  </select>
+                </div>
+                <button type="submit" class="btn btn--navy btn--sm">Volunteer via WhatsApp</button>
+                <div id="volFeedback" class="feedback-banner" role="status" aria-live="polite"></div>
+              </form>
+            </div>
           </div>
-          <button type="button" class="btn btn--forest btn--sm" id="pvcChecklistBtn">Set Personal PVC Checklist</button>
+
+          <div class="right-stack">
+            <div class="card card--navy">
+              <h3>Stand with us</h3>
+              <p style="color:rgba(243,245,248,0.84); font-size:0.93rem; margin:0.55rem 0 1.15rem;">
+                Canvass your street, share the manifesto on WhatsApp, or help organise ward outreach across Irepodun/Orolu.
+              </p>
+              <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+                <a href="#volunteerForm" class="btn btn--primary btn--sm">Volunteer</a>
+                <a href="https://api.whatsapp.com/send?phone=2349131449706&text=Hello%20GN%20Adekunle%20PEACE%20Team%2C%20please%20add%20me%20to%20WhatsApp%20updates%20for%20Irepodun%2FOrolu." class="btn btn--outline btn--sm" style="color:#ffffff; border-color:rgba(255,255,255,0.28);">
+                  WhatsApp desk (09131449706)
+                </a>
+              </div>
+            </div>
+
+            <div class="pvc-card" role="region" aria-label="PVC Readiness">
+              <h3 style="color:var(--navy-900); font-size:1.25rem;">Is your PVC ready?</h3>
+              <p style="color:var(--ink-700); font-size:0.93rem; margin:0.55rem 0 1rem;">
+                State House of Assembly election day is scheduled for <strong>February 6, 2027</strong> (with Presidential &amp; National Assembly on <strong>January 16, 2027</strong>). Keep your Permanent Voter Card (PVC) safe and confirm your polling unit ahead of time.
+              </p>
+              <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+                <a href="https://cvr.inecnigeria.org/pu" target="_blank" rel="noopener noreferrer" class="btn btn--navy btn--sm">
+                  Find my polling unit on INEC →
+                </a>
+                <button type="button" class="btn btn--outline btn--sm" id="pvcChecklistBtn">PVC checklist</button>
+              </div>
+              <div id="pvcChecklistOutput" class="feedback-banner feedback-banner--success" role="status" aria-live="polite"></div>
+            </div>
+          </div>
         </div>
-        <div id="pvcChecklistOutput" class="feedback-banner feedback-banner--success" style="margin-top:0.75rem;" role="status" aria-live="polite"></div>
       </div>
     </section>
   </main>
@@ -1234,35 +1307,48 @@
     (function () {
       "use strict";
 
-      const STORAGE_KEY = "peace_irepodun_orolu_submissions_v2";
       const WHATSAPP_NUMBER = "2349131449706";
+      const STORAGE_KEY = "peace_irepodun_orolu_submissions_v1";
 
-      function openWhatsAppMessage(message) {
-        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-        window.open(url, "_blank", "noopener,noreferrer");
-        return url;
-      }
-
-      function showWhatsAppReady(feedback, message, url) {
-        feedback.className = "feedback-banner feedback-banner--success is-visible";
-        feedback.textContent = `${message} Tap Send in WhatsApp to deliver it. If WhatsApp did not open, `;
-
-        const link = document.createElement("a");
-        link.href = url;
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-        link.textContent = "open your message";
-        feedback.append(link);
-      }
+      const DEFAULT_SUBMISSIONS = [
+        {
+          id: "seed-1",
+          priorities: ["Roads & Market Access", "Health Centres & Care"],
+          town: "Ifon-Osun",
+          phone: "0803 •••• 104",
+          name: "Akinwale",
+          note: "Farm-to-market roads and primary healthcare staffing need steady follow-up.",
+          createdAt: "Recent"
+        },
+        {
+          id: "seed-2",
+          priorities: ["Interest-Free Micro-Loans", "School Fees & Classrooms"],
+          town: "Erin-Osun",
+          phone: "0806 •••• 219",
+          name: "Folake",
+          note: "Women traders and widows need fair micro-loan access and affordable school fees.",
+          createdAt: "Recent"
+        },
+        {
+          id: "seed-3",
+          priorities: ["Youth Skills & ICT", "Peace, Security & Land"],
+          town: "Ilobu",
+          phone: "0812 •••• 388",
+          name: "Tunde",
+          note: "Skill training with starter tools and peaceful conflict resolution across towns.",
+          createdAt: "Recent"
+        }
+      ];
 
       const COMMUNITY_DATA = {
         "Ifon-Osun": {
-          session: "Next Listening Session: Schedule to be announced (Ifon-Osun Ward Stop)",
+          sessionLabel: "[Date] • [Venue], Ifon-Osun",
+          sessionNote: "Open to everyone. Come with your questions; we listen first and note what matters most.",
           coordinators: [
-            "Ifon-Osun Ward Mobilisation Lead (Coordinator slot — assign name)",
-            "Women & Widows Outreach Lead (Coordinator slot — assign name)",
-            "Youth & Skills Desk Lead (Coordinator slot — assign name)"
+            "[Name] • Ward Coordinator (Ifon-Osun)",
+            "[Name] • Community Mobiliser (Ifon-Osun)"
           ],
+          coordinatorNote: "Reach ward leads to share local updates. Concerns feed directly into constituency planning.",
           concerns: [
             "Roads & Market Access",
             "Health Centres & Care",
@@ -1270,12 +1356,13 @@
           ]
         },
         "Erin-Osun": {
-          session: "Next Listening Session: Schedule to be announced (Erin-Osun Ward Stop)",
+          sessionLabel: "[Date] • [Venue], Erin-Osun",
+          sessionNote: "Open to everyone. Come with your questions; we listen first and note what matters most.",
           coordinators: [
-            "Erin-Osun Ward Mobilisation Lead (Coordinator slot — assign name)",
-            "Micro-Enterprise & Cooperatives Lead (Coordinator slot — assign name)",
-            "Education & Parents Desk Lead (Coordinator slot — assign name)"
+            "[Name] • Ward Coordinator (Erin-Osun)",
+            "[Name] • Community Mobiliser (Erin-Osun)"
           ],
+          coordinatorNote: "Reach ward leads to share local updates. Concerns feed directly into constituency planning.",
           concerns: [
             "Interest-Free Micro-Loans",
             "School Fees & Classrooms",
@@ -1283,12 +1370,13 @@
           ]
         },
         "Ilobu": {
-          session: "Next Listening Session: Schedule to be announced (Ilobu Ward Stop)",
+          sessionLabel: "[Date] • [Venue], Ilobu",
+          sessionNote: "Open to everyone. Come with your questions; we listen first and note what matters most.",
           coordinators: [
-            "Ilobu Ward Mobilisation Lead (Coordinator slot — assign name)",
-            "Youth Peace & ICT Desk Lead (Coordinator slot — assign name)",
-            "Community Projects Tracker Lead (Coordinator slot — assign name)"
+            "[Name] • Ward Coordinator (Ilobu)",
+            "[Name] • Community Mobiliser (Ilobu)"
           ],
+          coordinatorNote: "Reach ward leads to share local updates. Concerns feed directly into constituency planning.",
           concerns: [
             "Youth Skills & ICT",
             "Health Centres & Care",
@@ -1383,14 +1471,22 @@
         }
       ];
 
+      function buildWhatsAppUrl(message) {
+        return `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=${encodeURIComponent(message)}`;
+      }
+
+      function redirectToWhatsApp(url) {
+        window.location.assign(url);
+      }
+
       function loadSubmissions() {
         try {
           const raw = localStorage.getItem(STORAGE_KEY);
-          if (!raw) return [];
+          if (!raw) return [...DEFAULT_SUBMISSIONS];
           const parsed = JSON.parse(raw);
-          return Array.isArray(parsed) ? parsed : [];
+          return Array.isArray(parsed) && parsed.length ? parsed : [...DEFAULT_SUBMISSIONS];
         } catch (_) {
-          return [];
+          return [...DEFAULT_SUBMISSIONS];
         }
       }
 
@@ -1403,6 +1499,15 @@
       }
 
       let submissions = loadSubmissions();
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
 
       function renderTally() {
         const tallyEl = document.getElementById("priorityTally");
@@ -1459,15 +1564,6 @@
           .join("");
       }
 
-      function escapeHtml(str) {
-        return String(str)
-          .replace(/&/g, "&amp;")
-          .replace(/</g, "&lt;")
-          .replace(/>/g, "&gt;")
-          .replace(/"/g, "&quot;")
-          .replace(/'/g, "&#39;");
-      }
-
       function initSpeakUp() {
         const chips = document.querySelectorAll("#priorityChips .chip-btn");
         chips.forEach((chip) => {
@@ -1508,17 +1604,6 @@
             return;
           }
 
-          const whatsappMessage = [
-            "Hello GN Adekunle PEACE Team, I want to share a constituency priority.",
-            "",
-            `Community: ${town}`,
-            `Name: ${name || "Not provided"}`,
-            `Phone: ${phone}`,
-            `Priorities: ${selected.join(", ")}`,
-            `Note: ${note}`
-          ].join("\n");
-          const whatsappUrl = openWhatsAppMessage(whatsappMessage);
-
           submissions.unshift({
             id: String(Date.now()),
             priorities: selected,
@@ -1531,11 +1616,22 @@
 
           saveSubmissions(submissions);
           renderTally();
-          showWhatsAppReady(
-            feedback,
-            `Thank you${name ? ", " + name : ""}. Your priority message is ready.`,
-            whatsappUrl
-          );
+
+          const waMessage = [
+            "SPEAK UP — Irepodun/Orolu PEACE",
+            `Name: ${name || "Resident"}`,
+            `Town: ${town}`,
+            `Phone: ${phone}`,
+            `Priorities: ${selected.join(", ")}`,
+            `Note: ${note}`
+          ].join("\n");
+
+          const waUrl = buildWhatsAppUrl(waMessage);
+
+          feedback.classList.add("feedback-banner--success");
+          feedback.innerHTML = `Opening WhatsApp to 09131449706... <a href="${escapeHtml(waUrl)}" style="text-decoration:underline;">Tap here to send on WhatsApp</a> if it does not open automatically.`;
+
+          redirectToWhatsApp(waUrl);
         });
 
         document.getElementById("exportCsvBtn").addEventListener("click", () => {
@@ -1567,34 +1663,38 @@
       }
 
       function initCommunityTabs() {
-        const tabs = document.querySelectorAll(".tab-btn");
+        const tabs = document.querySelectorAll(".town-tab");
         const panel = document.getElementById("communityPanel");
 
         function renderTown(town) {
           const data = COMMUNITY_DATA[town];
           if (!data) return;
+
+          const townNotes = submissions.filter((s) => s.town === town).slice(0, 2);
+          const concernsHtml = townNotes.length
+            ? `<ul class="clean-list" style="color:rgba(243,245,248,0.88);">
+                ${townNotes.map((n) => `<li><strong>${escapeHtml((n.priorities || []).join(", "))}:</strong> ${escapeHtml(n.note)}</li>`).join("")}
+              </ul>`
+            : `<p style="color:rgba(243,245,248,0.86); font-size:0.9rem; margin:0.45rem 0 0;">
+                Top focus areas for ${escapeHtml(town)}: ${escapeHtml(data.concerns.join(", "))}. Use <em>Speak Up</em> above to log what residents in ${escapeHtml(town)} care about most.
+              </p>`;
+
           panel.innerHTML = `
             <div class="card">
-              <span class="sub-label">Next Listening Session</span>
-              <h3>${escapeHtml(town)}</h3>
-              <p style="color:var(--ink-700); margin-top:0.5rem;">${escapeHtml(data.session)}</p>
-              <p style="font-size:0.86rem; color:var(--ink-500);">
-                Open to residents across all wards, with notes feeding directly into constituency planning and year-end town halls.
-              </p>
+              <span class="sub-label">Next listening session</span>
+              <h3 style="color:var(--navy-900);">${escapeHtml(data.sessionLabel)}</h3>
+              <p style="color:var(--ink-500); font-size:0.92rem; margin:0.55rem 0 0;">${escapeHtml(data.sessionNote)}</p>
             </div>
             <div class="card">
-              <span class="sub-label">Ward Coordinators</span>
-              <h3>${escapeHtml(town)} Team</h3>
-              <ul class="clean-list">
-                ${data.coordinators.map((c) => `<li>${escapeHtml(c)}</li>`).join("")}
-              </ul>
+              <span class="sub-label">Your ward coordinators</span>
+              <div style="font-weight:700; color:var(--navy-900); line-height:1.5;">
+                ${data.coordinators.map((c) => `<div>${escapeHtml(c)}</div>`).join("")}
+              </div>
+              <p style="color:var(--ink-500); font-size:0.9rem; margin:0.65rem 0 0;">${escapeHtml(data.coordinatorNote)}</p>
             </div>
-            <div class="card">
-              <span class="sub-label">Top Concerns</span>
-              <h3>Priority Focus</h3>
-              <ul class="clean-list">
-                ${data.concerns.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
-              </ul>
+            <div class="card card--navy">
+              <span class="sub-label">What ${escapeHtml(town)} has told us</span>
+              ${concernsHtml}
             </div>
           `;
         }
@@ -1628,11 +1728,10 @@
           detail.innerHTML = `
             <div>
               <span class="eyebrow">${escapeHtml(current.letter)} — PEACE Pillar</span>
-              <h3 style="margin-top:0.65rem; font-size:1.5rem;">${escapeHtml(current.title)}</h3>
+              <h3 style="margin-top:0.65rem; font-size:1.5rem; color:var(--navy-900);">${escapeHtml(current.title)}</h3>
               <p style="color:var(--ink-700); margin-top:0.65rem;">${escapeHtml(current.pledge)}</p>
               <div style="margin-top:1.1rem; display:flex; flex-wrap:wrap; gap:0.6rem;">
-                <a href="#full-manifesto" class="btn btn--forest btn--sm" id="openManifestoFromPillar">Read Full Manifesto</a>
-                <a href="#speak-up" class="btn btn--outline btn--sm">Flag This Priority</a>
+                <a href="#full-manifesto" class="btn btn--navy btn--sm" id="openManifestoFromPillar">Read Full Manifesto</a>
               </div>
             </div>
             <div class="measure-box">
@@ -1717,26 +1816,35 @@
           const name = document.getElementById("volName").value.trim();
           const phone = document.getElementById("volPhone").value.trim();
           const town = document.getElementById("volTown").value;
-          const whatsappMessage = [
-            "Hello GN Adekunle PEACE Team, I would like to volunteer.",
-            "",
+
+          volFeedback.className = "feedback-banner is-visible";
+
+          if (!name || !phone || phone.length < 7) {
+            volFeedback.classList.add("feedback-banner--error");
+            volFeedback.textContent = "Please enter your name and valid WhatsApp phone number.";
+            return;
+          }
+
+          const waMessage = [
+            "VOLUNTEER SIGN-UP — Irepodun/Orolu PEACE",
             `Name: ${name}`,
-            `Phone: ${phone}`,
-            `Preferred community: ${town}`
+            `Phone/WhatsApp: ${phone}`,
+            `Preferred Town: ${town}`
           ].join("\n");
-          const whatsappUrl = openWhatsAppMessage(whatsappMessage);
-          showWhatsAppReady(
-            volFeedback,
-            `Thank you, ${name}. Your volunteer message is ready.`,
-            whatsappUrl
-          );
+
+          const waUrl = buildWhatsAppUrl(waMessage);
+
+          volFeedback.classList.add("feedback-banner--success");
+          volFeedback.innerHTML = `Opening WhatsApp to 09131449706... <a href="${escapeHtml(waUrl)}" style="text-decoration:underline;">Tap here to send on WhatsApp</a> if it does not open automatically.`;
+
+          redirectToWhatsApp(waUrl);
         });
 
         const pvcBtn = document.getElementById("pvcChecklistBtn");
         const pvcOut = document.getElementById("pvcChecklistOutput");
         pvcBtn.addEventListener("click", () => {
           pvcOut.classList.add("is-visible");
-          pvcOut.textContent = "PVC Checklist: 1) Locate your PVC in a safe dry place. 2) Check your polling unit details on official INEC channels. 3) Plan ahead for election day in 2027.";
+          pvcOut.textContent = "PVC Readiness Checklist: 1) Locate your PVC and keep it safe. 2) Confirm your polling unit details on INEC's official locator. 3) Plan ahead for voting day in February 2027.";
         });
       }
 
